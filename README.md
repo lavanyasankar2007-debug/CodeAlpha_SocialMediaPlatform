@@ -113,10 +113,18 @@ python -m venv .venv
 
 ### 4. Activate the Virtual Environment
 
-For Windows:
+**For Windows PowerShell:**
 
-```bash
-.venv\Scripts\activate
+If script execution is blocked, run:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+Then activate the virtual environment:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
 ```
 
 ### 5. Install Dependencies
